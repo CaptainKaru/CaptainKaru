@@ -1,8 +1,10 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/CaptainKaru/CaptainKaru/main/assets/banner.png" alt="CS Library Banner" width="100%" />
+  <img src="assets/banner.jpg" alt="CaptainKaru CS Library Banner" width="100%" />
 </div>
 
-<h1 align="center">📚 CS Library</h1>
+<br>
+
+<h1 align="center">📚 CaptainKaru's CS Library</h1>
 
 <p align="center">
   <i>The ultimate open-source collection of resources for Computer Science students.</i>
