@@ -9,8 +9,8 @@
       <td align="left" style="padding: 24px 30px;">
         <p><code>CaptainKaru / README.md</code></p>
         <h1>Carl Roy F. Arañez</h1>
-        <p><strong>Full-stack web developer · digitizing traditional workflows</strong></p>
-        <p>Freelance · Veris backend · GCI World cohort · DOST scholar · Computer Science at VSU</p>
+        <p><strong>Frontend Web Developer</strong></p>
+        <p>Computer Science at VSU</p>
       </td>
     </tr>
   </table>
@@ -20,25 +20,12 @@
 
 I'm Carl, a Computer Science student at Visayas State University and a DOST scholar. I build web applications that turn traditional, paper-based workflows into reliable software. I care about clean, responsive experiences and thoughtful details, and I'm always learning and improving my craft.
 
-- **Freelance web developer** — building full-stack apps for clients, from schema to deployment.
-- **Backend developer at Veris** — contributing to a workflow platform used by VSU course organizations and the student council.
-- **GCI World cohort member**
-- **DOST scholar**
-
 ## Education
 
 **Visayas State University** · Faculty of Computing  
 BS Computer Science · 2024–present
 
 ## Projects
-
-### Student Management System
-
-**C++ · SQL · Full-stack development**
-
-- Built a student records application with automated grade calculations.
-- Wrote SQL queries for joins, aggregates, and batch operations.
-- Designed a guided CLI with input validation.
 
 ### EcoBayan Platform Prototype
 
