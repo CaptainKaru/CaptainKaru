@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPO/main/assets/banner.png" alt="CS Library Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/CaptainKaru/CaptainKaru/main/assets/banner.png" alt="CS Library Banner" width="100%" />
 </div>
 
 <h1 align="center">📚 CS Library</h1>
